@@ -1,0 +1,61 @@
+KISLAY | INVESTMENT REVIEW
+
+Open index.html in Edge or Chrome. Use the arrow keys or the bottom buttons.
+For a six-page presentation open Investment Review.pdf. Both work offline.
+
+INTERVIEW WALKTHROUGH
+
+01  Define the comparison
+A hypothetical investor put ₹5 lakh into seven holdings in June 2025.
+The IT-heavy allocation was chosen after seeing results to illustrate a loss.
+UTI Direct Growth NAV is an investable passive comparison. Stock adjusted
+returns and NAV include distributions. The price index is context only.
+The portfolio lost 4.84%. UTI gained 4.35%. The gap is 9.20 percentage
+points using unrounded data. It is not a measure of risk-adjusted alpha.
+
+02  Reconcile the shortfall
+Each excess contribution is the holding gain less the return that the
+same starting capital earned in UTI. Add all seven to recover the gap.
+Click Wipro to inspect its chart. Use Back to return to attribution.
+Do not equate a high weight with a loss. Both weight and return matter.
+
+03  Separate time windows
+The portfolio had lost ₹83,465 by 16 June 2026. The next ₹59,262 gain
+left ₹24,203 unrecovered. The August to October drawdown occurred inside
+this period. Subtracting it again would double-count losses.
+
+04  Test a hypothesis
+Wipro’s 15 December disclosure came after the August to October drawdown.
+It cannot explain that earlier loss. Ask what information was available
+at the time. Separate a survey about AI adoption from booked revenue.
+News is a curated archive. Source links need internet access.
+
+05  Show where AI adds value
+Ask "What did Wipro contribute?" in the live analyst. The local service
+sends the question and computed evidence to Groq GPT-OSS 120B. The model
+selects relevant evidence IDs. The browser validates those IDs, renders
+the matching facts and links to their source screens. Selection can still
+be irrelevant. Unknown questions can return no evidence.
+Groq drafted the two preset summaries. They were checked and edited.
+The model initially misidentified the largest recovery contributor.
+The holdings show HCLTech led the default example with ₹25,047.
+Custom holdings and topic shortcuts use local calculations.
+
+06  Make the trade-off concrete
+Try IT sell-off and IT rebound with the same 50% transfer. Compare
+the result against doing nothing under the same market assumptions.
+A transfer cuts direct IT exposure but can sacrifice upside. Indirect
+IT exposure remains. No expected return or guaranteed recovery is assumed.
+
+RESEARCH TOOLS
+Chart terminal, AI event study, strategy backtest and formulas are separate.
+The walk-forward KNN experiment underperformed holding in the default test.
+It is a historical robustness check, not the engine behind the AI briefing.
+All data is a fixed snapshot. Editing a CSV does not change embedded data.
+
+LIVE QUESTIONS
+On Windows with Python 3.10+ and internet, run Start AI.cmd and enter your
+own Groq key at the hidden prompt. GROQ_API_KEY is also supported.
+Keep the local server open during the demo. Close it to stop.
+No credentials are included. Do not include private data in questions.
+TradingView Lightweight Charts 4.2.3 is bundled under LICENSE and NOTICE.
